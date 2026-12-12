@@ -1,7 +1,7 @@
 {
-"versionCode": 21,
-"versionName": "1.9.0-alpha11",
-"apkUrl": "https://github.com/Mitocarlos/meus-servicos-atualizacoes/releases/latest/download/app-release.apk",
-"changelog": "Versão-base Release da Alpha11. Preparação do canal oficial de atualizações.",
-"mandatory": false
+  "versionCode": 22,
+  "versionName": "1.9.1-alpha12",
+  "apkUrl": "https://github.com/Mitocarlos/meus-servicos-atualizacoes/releases/latest/download/app-release.apk",
+  "changelog": "Primeira versão funcional oficial. Release corrigida, integração com Google Drive e verificação de atualizações.",
+  "mandatory": false
 }
