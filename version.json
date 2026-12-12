@@ -1,7 +1,8 @@
+
 {
-  "versionCode": 22,
-  "versionName": "1.9.1-alpha12",
+  "versionCode": 23,
+  "versionName": "1.9.2-alpha13",
   "apkUrl": "https://github.com/Mitocarlos/meus-servicos-atualizacoes/releases/latest/download/app-release.apk",
-  "changelog": "Primeira versão funcional oficial. Release corrigida, integração com Google Drive e verificação de atualizações.",
+  "changelog": "Alpha13: correção do cartão Seu resultado nos temas, inclusão de ano e motorização dos veículos e novas opções de cores e personalização.",
   "mandatory": false
 }
