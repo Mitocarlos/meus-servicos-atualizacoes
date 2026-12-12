@@ -1,0 +1,22 @@
+Meus Serviços — Atualizações
+
+Repositório oficial de distribuição de atualizações do aplicativo Meus Serviços para Android.
+
+Informações
+
+- Aplicativo: Meus Serviços
+- Versão-base: 1.9.0-alpha11
+- VersionCode: 21
+
+Segurança
+
+- Não armazenar código-fonte privado.
+- Não publicar arquivos JKS ou keystore.
+- Não publicar senhas ou tokens.
+- Todas as atualizações devem utilizar a assinatura oficial do aplicativo.
+
+Atualizações
+
+As novas versões serão disponibilizadas por meio de GitHub Releases.
+
+A instalação das atualizações sempre dependerá da autorização do usuário.
