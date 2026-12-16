@@ -1,8 +1,7 @@
-
 {
-  "versionCode": 23,
-  "versionName": "1.9.2-alpha13",
+  "versionCode": 26,
+  "versionName": "1.9.5-alpha16",
   "apkUrl": "https://github.com/Mitocarlos/meus-servicos-atualizacoes/releases/latest/download/app-release.apk",
-  "changelog": "Alpha13: correção do cartão Seu resultado nos temas, inclusão de ano e motorização dos veículos e novas opções de cores e personalização.",
+  "changelog": "Alpha16: melhorias no Banco de Horas, integração de comissões, verificação automática de atualizações e backup otimizado no Google Drive.",
   "mandatory": false
 }
